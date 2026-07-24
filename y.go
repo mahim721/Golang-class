@@ -1,5 +1,8 @@
 package main
+
 import "fmt"
+
+/*
 //func jamin(a *int) {
 //if a==nil {
 //fmt.Println("The pointer is empty.")
@@ -95,3 +98,48 @@ fmt.Println(gole.name)
 }
 
 
+
+// Rectangle defines the structure for a rectangle
+type Rectangle struct {
+    Length float64
+    Width  float64
+}
+
+// Area calculates the area of the rectangle
+func (r Rectangle) Area() float64 {
+    return r.Length * r.Width
+}
+
+func main() {
+    rect := Rectangle{Length: 10.5, Width: 5.0}
+    fmt.Printf("The area of the rectangle is: %.2f\n", rect.Area())
+}
+
+func calculate ( a float64, b float64) float64{
+area:= a*b
+return a
+}
+
+
+// CalculateArea takes length 'a' and width 'b' as parameters and returns the area.
+func CalculateArea(a, b float64) float64 {
+	return a * b
+}
+
+func main() {
+	result := CalculateArea(10.5, 5.0)
+	fmt.Printf("The area of the rectangle is: %.2f\n", result)
+}
+*/
+// Fixed: The return type must list both float64 values in parentheses
+func calculate(a float64, b float64) (float64, float64) {
+	area := a * b
+	para := a + b // Note: Perimeter formula is usually 2 * (a + b)
+	return area, para
+}
+
+func main() {
+	// Fixed: Used the := operator to declare and assign new variables x and y
+	x, _ := calculate(4, 5)
+	fmt.Printf("Area: %.2f, Perimeter/Parameter: %.2f\n", x)
+}
